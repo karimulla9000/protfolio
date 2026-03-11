@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - DUTTALURI KARIMULLA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --secondary: #a855f7;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 60px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border-radius: 4px;
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .header-left h1 {
+            font-size: 2.5rem;
+            color: var(--text-dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        .header-left p {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .header-right {
+            text-align: right;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-content {
+            padding-left: 5px;
+        }
+
+        .edu-item,
+        .project-item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .item-sub {
+            font-style: italic;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+        }
+
+        .item-desc {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .skill-item {
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-item::before {
+            content: "•";
+            color: var(--primary);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -0.5em;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+
+            .resume-container {
+                box-shadow: none;
+                width: 100%;
+                max-width: 100%;
+                padding: 30px;
+            }
+
+            .no-print {
+                display: none;
+            }
+        }
+
+        .btn-print {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
+            z-index: 100;
+        }
+
+        .btn-print:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="btn-print no-print" onclick="window.print()">Print / Save as PDF</button>
+
+    <div class="resume-container">
+        <header>
+            <div class="header-left">
+                <h1>DUTTALURI KARIMULLA</h1>
+                <p>Computer Science Student | Aspiring Developer</p>
+            </div>
+            <div class="header-right">
+                <p>Email: karimulla@example.com</p>
+                <p>Location: Kalasalingam University, TN</p>
+                <p>LinkedIn: linkedin.com/in/karimulla</p>
+            </div>
+        </header>
+
+        <section>
+            <h2>Education</h2>
+            <div class="edu-item">
+                <div class="item-header">
+                    <span>B.Tech in Computer Science and Engineering</span>
+                    <span>2023 - 2027</span>
+                </div>
+                <div class="item-sub">Kalasalingam Academy of Research and Education (KARE)</div>
+                <div class="item-desc">Currently in 2nd Year. Maintaining a focused approach towards software
+                    architecture, algorithms, and database management.</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">Java (Core & Advanced)</div>
+                <div class="skill-item">SQL & Database Management</div>
+                <div class="skill-item">Web Technologies (HTML, CSS, JavaScript)</div>
+                <div class="skill-item">Git & GitHub</div>
+                <div class="skill-item">Problem Solving & Algorithms</div>
+                <div class="skill-item">Sustainable Tech Solutions</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="project-item">
+                <div class="item-header">
+                    <span>Solar Energy / Sustainable Development Project</span>
+                </div>
+                <div class="item-desc">Focused on analyzing solar irradiance data to optimize panel placement and energy
+                    efficiency in urban environments.</div>
+            </div>
+            <div class="project-item">
+                <div class="item-header">
+                    <span>Retail Database Management System</span>
+                </div>
+                <div class="item-desc">Designed a comprehensive relational database for inventory tracking, sales
+                    analytics, and employee management using optimized SQL.</div>
+            </div>
+            <div class="project-item">
+                <div class="item-header">
+                    <span>Discount Combination Generator</span>
+                </div>
+                <div class="item-desc">Developed a Java-based algorithm to calculate optimal discount pairings for
+                    e-commerce carts to maximize customer savings.</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications & Extracurricular</h2>
+            <div class="section-content">
+                <p class="item-desc">• Active contributor to sustainable technology research groups.</p>
+                <p class="item-desc">• Enthusiastic participant in competitive programming challenges.</p>
+                <p class="item-desc">• Proficient in team collaboration and agile methodologies.</p>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

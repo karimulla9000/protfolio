@@ -1,0 +1,39 @@
+.resume-container {
+    max-width: 800px;
+    margin: 50px auto 0;
+    padding: 60px;
+    text-align: center;
+}
+
+.resume-icon {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.resume-heading {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.resume-text {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.resume-download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 40px;
+}
+
+@media (max-width: 768px) {
+    .resume-container {
+        padding: 40px 20px;
+    }
+}
