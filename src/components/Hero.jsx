@@ -1,5 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
+import profileImg from '../assets/profile.jpeg';
 import './Hero.css';
 
 const Hero = () => {
@@ -55,6 +55,17 @@ const Hero = () => {
             </div>
 
             <div className="hero-visual">
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.8, delay: 0.5 }}
+                    className="profile-container"
+                >
+                    <div className="profile-glow"></div>
+                    <img src={profileImg} alt="DUTTALURI KARIMULLA" className="profile-img" />
+                    <div className="profile-frame"></div>
+                </motion.div>
+
                 <div className="blob blob-1"></div>
                 <div className="blob blob-2"></div>
                 <div className="floating-elements">
